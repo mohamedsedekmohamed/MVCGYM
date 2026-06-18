@@ -1,0 +1,15 @@
+D:\route\NTiergym\MVCGYM\MVC.BLL\bin\Debug\net10.0\MVC.BLL.deps.json
+D:\route\NTiergym\MVCGYM\MVC.BLL\bin\Debug\net10.0\MVC.BLL.dll
+D:\route\NTiergym\MVCGYM\MVC.BLL\bin\Debug\net10.0\MVC.BLL.pdb
+D:\route\NTiergym\MVCGYM\MVC.BLL\bin\Debug\net10.0\MVC.DAL.dll
+D:\route\NTiergym\MVCGYM\MVC.BLL\bin\Debug\net10.0\MVC.DAL.pdb
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\MVC.BLL.csproj.AssemblyReference.cache
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\MVC.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\MVC.BLL.AssemblyInfoInputs.cache
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\MVC.BLL.AssemblyInfo.cs
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\MVC.BLL.csproj.CoreCompileInputs.cache
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\MVC.BLL.csproj.Up2Date
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\MVC.BLL.dll
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\refint\MVC.BLL.dll
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\MVC.BLL.pdb
+D:\route\NTiergym\MVCGYM\MVC.BLL\obj\Debug\net10.0\ref\MVC.BLL.dll

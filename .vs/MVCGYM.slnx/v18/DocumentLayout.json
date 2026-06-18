@@ -1,0 +1,385 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\route\\NTiergym\\MVCGYM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71641F7F-9671-15F3-25E3-1951604AE3B7}|MVC.PL\\MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.pl\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71641F7F-9671-15F3-25E3-1951604AE3B7}|MVC.PL\\MVC.Pl.csproj|solutionrelative:mvc.pl\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71641F7F-9671-15F3-25E3-1951604AE3B7}|MVC.PL\\MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.pl\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71641F7F-9671-15F3-25E3-1951604AE3B7}|MVC.PL\\MVC.Pl.csproj|solutionrelative:mvc.pl\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71641F7F-9671-15F3-25E3-1951604AE3B7}|MVC.PL\\MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71641F7F-9671-15F3-25E3-1951604AE3B7}|MVC.PL\\MVC.Pl.csproj|solutionrelative:mvc.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C59CDFF-EFC1-5672-1DD9-AB278987EA1D}|MVC.BLL\\MVC.BLL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.bll\\service\\classes\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C59CDFF-EFC1-5672-1DD9-AB278987EA1D}|MVC.BLL\\MVC.BLL.csproj|solutionrelative:mvc.bll\\service\\classes\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C59CDFF-EFC1-5672-1DD9-AB278987EA1D}|MVC.BLL\\MVC.BLL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.bll\\viewmodel\\memberviewmodel\\memberviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C59CDFF-EFC1-5672-1DD9-AB278987EA1D}|MVC.BLL\\MVC.BLL.csproj|solutionrelative:mvc.bll\\viewmodel\\memberviewmodel\\memberviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C59CDFF-EFC1-5672-1DD9-AB278987EA1D}|MVC.BLL\\MVC.BLL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.bll\\mvc.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C59CDFF-EFC1-5672-1DD9-AB278987EA1D}|MVC.BLL\\MVC.BLL.csproj|solutionrelative:mvc.bll\\mvc.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C59CDFF-EFC1-5672-1DD9-AB278987EA1D}|MVC.BLL\\MVC.BLL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.bll\\service\\interface\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C59CDFF-EFC1-5672-1DD9-AB278987EA1D}|MVC.BLL\\MVC.BLL.csproj|solutionrelative:mvc.bll\\service\\interface\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\repositories\\classes\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\repositories\\classes\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71641F7F-9671-15F3-25E3-1951604AE3B7}|MVC.PL\\MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.pl\\controllers\\planscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71641F7F-9671-15F3-25E3-1951604AE3B7}|MVC.PL\\MVC.Pl.csproj|solutionrelative:mvc.pl\\controllers\\planscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\dbcontexts\\dbgymcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\dbcontexts\\dbgymcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\healthrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\healthrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\gymuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\gymuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\enum\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\enum\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\valueobject\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\valueobject\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\date\\models\\enum\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D4086C7-F159-0A45-1444-44220D9E554B}|MVC.DAL\\MVC.DAL.csproj|solutionrelative:mvc.dal\\date\\models\\enum\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.PL\\Views\\Members\\index.cshtml",
+              "RelativeDocumentMoniker": "MVC.PL\\Views\\Members\\index.cshtml",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.PL\\Views\\Members\\index.cshtml",
+              "RelativeToolTip": "MVC.PL\\Views\\Members\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-18T13:26:19.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.PL\\Program.cs",
+              "RelativeDocumentMoniker": "MVC.PL\\Program.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.PL\\Program.cs",
+              "RelativeToolTip": "MVC.PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T13:21:29.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MemberService.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\Service\\Classes\\MemberService.cs",
+              "RelativeDocumentMoniker": "MVC.BLL\\Service\\Classes\\MemberService.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\Service\\Classes\\MemberService.cs",
+              "RelativeToolTip": "MVC.BLL\\Service\\Classes\\MemberService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwB0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:50:25.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MemberViewModel.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\Viewmodel\\MemberViewModel\\MemberViewModel.cs",
+              "RelativeDocumentMoniker": "MVC.BLL\\Viewmodel\\MemberViewModel\\MemberViewModel.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\Viewmodel\\MemberViewModel\\MemberViewModel.cs",
+              "RelativeToolTip": "MVC.BLL\\Viewmodel\\MemberViewModel\\MemberViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:49:26.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IMemberService.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\Service\\Interface\\IMemberService.cs",
+              "RelativeDocumentMoniker": "MVC.BLL\\Service\\Interface\\IMemberService.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\Service\\Interface\\IMemberService.cs",
+              "RelativeToolTip": "MVC.BLL\\Service\\Interface\\IMemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:44:49.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MVC.BLL",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\MVC.BLL.csproj",
+              "RelativeDocumentMoniker": "MVC.BLL\\MVC.BLL.csproj",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\MVC.BLL.csproj",
+              "RelativeToolTip": "MVC.BLL\\MVC.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-18T12:40:22.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.PL\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "MVC.PL\\Controllers\\MembersController.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.PL\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "MVC.PL\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:31:33.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Repositories\\Classes\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Repositories\\Classes\\GenericRepository.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Repositories\\Classes\\GenericRepository.cs",
+              "RelativeToolTip": "MVC.DAL\\Repositories\\Classes\\GenericRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:24:28.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlansController.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.PL\\Controllers\\PlansController.cs",
+              "RelativeDocumentMoniker": "MVC.PL\\Controllers\\PlansController.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.PL\\Controllers\\PlansController.cs",
+              "RelativeToolTip": "MVC.PL\\Controllers\\PlansController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:21:33.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "MVC.DAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T11:58:51.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DBGYMContext.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\DbContexts\\DBGYMContext.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\DbContexts\\DBGYMContext.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\DbContexts\\DBGYMContext.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\DbContexts\\DBGYMContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T11:16:45.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\BaseEntity.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T11:26:54.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MemberShip.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\MemberShip.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\MemberShip.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\MemberShip.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\MemberShip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T10:51:56.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Session.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\Session.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Session.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:56:42.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Member.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\Member.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Member.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:47:15.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HealthRecord.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\HealthRecord.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\HealthRecord.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\HealthRecord.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\HealthRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:49:33.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\Category.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Category.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:54:07.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Specialty.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Enum\\Specialty.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\Enum\\Specialty.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Enum\\Specialty.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\Enum\\Specialty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:51:00.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\ValueObject\\Address.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\ValueObject\\Address.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\ValueObject\\Address.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\ValueObject\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:45:20.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Enum\\Gender.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\Enum\\Gender.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\Enum\\Gender.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\Enum\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:41:02.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GymUser.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\GymUser.cs",
+              "RelativeDocumentMoniker": "MVC.DAL\\Date\\Models\\GymUser.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\Date\\Models\\GymUser.cs",
+              "RelativeToolTip": "MVC.DAL\\Date\\Models\\GymUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:40:01.822Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

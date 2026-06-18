@@ -1,0 +1,141 @@
+@model IEnumerable<MVC.DAL.Date.Models.Plan>
+
+@{
+    ViewData["Title"] = "Plans";
+}
+
+<div class="container mt-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Plans Management</h2>
+
+        <a asp-action="Create"
+               class="btn btn-success">
+            + Add New Plan
+        </a>
+    </div>
+
+    <div class="card shadow">
+
+        <div class="card-header bg-dark text-white">
+            Plans List
+        </div>
+
+        <div class="card-body">
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered table-hover align-middle">
+
+                    <thead class="table-light">
+                        <tr>
+                            <th>Id</th>
+                            <th>Name</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                            <th>Duration</th>
+                            <th>Status</th>
+                            <th>Created</th>
+                            <th>Updated</th>
+                            <th width="220">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @if (Model.Any())
+                        {
+                            @foreach (var plan in Model)
+                            {
+                                <tr>
+
+                                    <td>@plan.Id</td>
+
+                                    <td>
+                                        <strong>@plan.Name</strong>
+                                    </td>
+
+                                    <td>
+                                        @(plan.Description.Length > 40
+                                            ? plan.Description.Substring(0, 40) + "..."
+                                            : plan.Description)
+                                    </td>
+
+                                    <td>
+                                        @plan.Price.ToString("C")
+                                    </td>
+
+                                    <td>
+                                        @plan.DurationInDays Days
+                                    </td>
+
+                                    <td>
+
+                                        @if (plan.IsActive)
+                                        {
+                                            <span class="badge bg-success">
+                                                Active
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">
+                                                Inactive
+                                            </span>
+                                        }
+
+                                    </td>
+
+                                    <td>
+                                        @plan.CreatedAt.ToString("dd/MM/yyyy")
+                                    </td>
+
+                                    <td>
+                                        @(plan.UpdatedAt?.ToString("dd/MM/yyyy") ?? "-")
+                                    </td>
+
+                                    <td>
+
+                                        <a asp-action="Details"
+                                               asp-route-id="@plan.Id"
+                                               class="btn btn-info btn-sm">
+                                            Details
+                                        </a>
+
+                                        <a asp-action="Edit"
+                                               asp-route-id="@plan.Id"
+                                               class="btn btn-warning btn-sm">
+                                            Edit
+                                        </a>
+
+                                        <a asp-action="Delete"
+                                               asp-route-id="@plan.Id"
+                                               class="btn btn-danger btn-sm">
+                                            Delete
+                                        </a>
+
+                                    </td>
+
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="9" class="text-center">
+                                    No Plans Found
+                                </td>
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{843DA65D-90E7-4839-A169-D11F5F646D50}|..\\MVC.BLL\\MVC.BLL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvcgym\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvcgym\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|solutionrelative:views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvcgym\\views\\sessions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|solutionrelative:views\\sessions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvcgym\\views\\schedule\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|solutionrelative:views\\schedule\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvcgym\\views\\plans\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|solutionrelative:views\\plans\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvcgym\\views\\membership\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|solutionrelative:views\\membership\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F6798AB-99DC-49F6-B749-CA95F4632DAA}|..\\MVC.DAL\\MVC.DAL.csproj|d:\\route\\ntiergym\\mvcgym\\mvc.dal\\dbcontexts\\dbgymcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|d:\\route\\ntiergym\\mvcgym\\mvcgym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F37B26-174F-577E-5715-27953E3B121F}|MVC.Pl.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:29:07.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Sessions\\index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Sessions\\index.cshtml",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Sessions\\index.cshtml",
+              "RelativeToolTip": "Views\\Sessions\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-17T12:26:02.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Schedule\\index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Schedule\\index.cshtml",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Schedule\\index.cshtml",
+              "RelativeToolTip": "Views\\Schedule\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-17T12:25:57.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Plans\\index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Plans\\index.cshtml",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Plans\\index.cshtml",
+              "RelativeToolTip": "Views\\Plans\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-17T12:25:48.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Membership\\index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Membership\\index.cshtml",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Membership\\index.cshtml",
+              "RelativeToolTip": "Views\\Membership\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-17T12:25:41.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Members\\index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Members\\index.cshtml",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Views\\Members\\index.cshtml",
+              "RelativeToolTip": "Views\\Members\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-17T12:25:17.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DBGYMContext.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\DbContexts\\DBGYMContext.cs",
+              "RelativeDocumentMoniker": "..\\MVC.DAL\\DbContexts\\DBGYMContext.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.DAL\\DbContexts\\DBGYMContext.cs",
+              "RelativeToolTip": "..\\MVC.DAL\\DbContexts\\DBGYMContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T03:10:21.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\MVC.BLL\\Class1.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVC.BLL\\Class1.cs",
+              "RelativeToolTip": "..\\MVC.BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T02:55:05.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\route\\NTiergym\\MVCGYM\\MVCGYM\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:38:37.723Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
